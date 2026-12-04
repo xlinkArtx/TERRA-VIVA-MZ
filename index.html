@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Terra Viva Pizzaria · Xai-Xai</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Fredoka:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Fredoka:wght@600;700&family=Jost:wght@500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--g:#0c3b26;--g2:#145236;--y:#fdb827;--c:#fdf1e4;--o:#e8742a;color-scheme:light}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
@@ -66,18 +66,22 @@ footer{background:var(--g);color:var(--c);padding:30px 6vw 100px;text-align:cent
 .hint{position:absolute;left:12px;bottom:20px;background:#000b;color:#fff;font:500 12px Outfit,sans-serif;padding:6px 11px;border-radius:99px;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.fire,.sparks,.steam,.embers,.em{display:none}}
 
-/* Logótipo em placa (como a fachada) */
-.logo,.logo.dk{background:#f3d65b;color:#17806a;border:2.5px solid #5b2230;border-radius:2px;padding:5px 13px 6px;align-items:center;box-shadow:inset 0 0 0 2px #f3d65b,inset 0 0 0 3px #5b223055,0 3px 10px #0004}
-.logo b,.logo.dk b{font:800 21px/1 Fraunces,Georgia,serif;letter-spacing:.04em;text-transform:uppercase;color:#17806a;text-shadow:none}
-.logo small,.logo.dk small{text-transform:uppercase;font:700 10.5px/1 Outfit,sans-serif;letter-spacing:.34em;margin:4px -.34em 0 0;color:#17806a}
-.logo.xl{padding:10px 24px 12px}.logo.xl b{font-size:40px}.logo.xl small{font-size:15px;margin-top:6px}
+/* Logótipo: letras verde-azeitona com linha laranja central, fundo laranja liso */
+.logo,.logo.dk{background:#FEAF1E;color:#5F6B1C;border:0;border-radius:2px;padding:7px 14px 8px;align-items:stretch;box-shadow:none;flex:none;white-space:nowrap;text-shadow:none}
+.logo b,.logo.dk b{position:relative;display:block;text-align:center;font:700 26px/1 Jost,"Avenir Next","Century Gothic",Montserrat,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#5F6B1C;background:none;-webkit-text-fill-color:#5F6B1C;-webkit-text-stroke:1px #5F6B1C;text-shadow:none;white-space:nowrap;padding:0}
+.logo b::after{content:attr(data-text);position:absolute;inset:0;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.3px #FEAF1E;letter-spacing:inherit;text-transform:uppercase;pointer-events:none}
+.logo small,.logo.dk small{display:block;align-self:stretch;text-align:center;text-transform:uppercase;font:500 8.5px/1 Outfit,sans-serif;letter-spacing:.6em;text-indent:.6em;margin:7px 0 0;color:#5F6B1C}
+.logo.xl{padding:14px 28px 16px;max-width:100%}.logo.xl b{font-size:clamp(28px,8vw,52px)}.logo.xl small{font-size:clamp(9px,2.6vw,15px);margin-top:11px}.about>*{min-width:0}
+footer .logo b{font-size:26px}
 
-/* Logótipo: traço central nas letras (como a placa) e sem quebra de linha */
-.logo{flex:none;white-space:nowrap}
-.logo b,.logo.dk b{white-space:nowrap;color:transparent;background:linear-gradient(to bottom,#17806a 0,#17806a 41%,#f3d65b 41%,#f3d65b 51%,#17806a 51%,#17806a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:.6px #17806a;padding-bottom:1px}
-.logo.xl b{background:linear-gradient(to bottom,#17806a 0,#17806a 42%,#f3d65b 42%,#f3d65b 50%,#17806a 50%,#17806a 100%);-webkit-background-clip:text;background-clip:text}
+/* Reel Terra Viva */
+#reel .rl{max-width:360px;margin:8px auto 0;background:var(--g);border-radius:22px;overflow:hidden;box-shadow:0 8px 22px #0c3b2630}
+#reel .rl .vw{position:relative;aspect-ratio:9/16;background:var(--g);cursor:pointer;overflow:hidden;-webkit-tap-highlight-color:transparent}
+#reel .rl .vw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#reel .rl figcaption{color:var(--c);padding:12px 16px 14px;text-align:center}
+#reel .rh{text-align:center}#reel .rh .sub{margin-left:auto;margin-right:auto}
 </style></head><body>
-<nav><a class="logo" href="#"><b>Terra Viva</b><small>Pizzaria</small></a><div class="lk"><a href="#camadas">Camadas</a><a href="#menu">Menu</a><a href="#sobre">Sobre</a><a href="#local">Localização</a></div><a class="btn" data-wa="Olá! Gostaria de fazer uma encomenda.">Encomendar</a></nav>
+<nav><a class="logo" href="#"><b data-text="Terra Viva">Terra Viva</b><small>A sua cafeteria</small></a><div class="lk"><a href="#camadas">Camadas</a><a href="#menu">Menu</a><a href="#sobre">Sobre</a><a href="#local">Localização</a></div><a class="btn" data-wa="Olá! Gostaria de fazer uma encomenda.">Encomendar</a></nav>
 <header class="hero"><div><div class="eyebrow">Terra Viva · A sua cafetaria</div><h1>Uma experiência de sabor que <em>começa antes</em> da primeira fatia.</h1><p>Descubra pizzas irresistíveis, ingredientes selecionados e sabores preparados para tornar cada momento especial.</p><div class="bt"><a class="btn" href="#menu">Explorar o menu</a><a class="btn o" data-wa="Olá! Gostaria de fazer uma encomenda.">Fazer uma encomenda</a></div></div>
 <div class="pz"><img data-i="pizza" alt="Pizza Margherita Terra Viva"></div></header>
 <section class="layers" id="camadas"><div class="pin"><img class="ovn" data-i="oven" alt=""><div class="glow"></div><div class="embers"></div><canvas class="fire" aria-hidden="true"></canvas><div class="flash"></div><div class="stage"><div class="tilt"><div class="spin">
@@ -87,12 +91,13 @@ footer{background:var(--g);color:var(--c);padding:30px 6vw 100px;text-align:cent
 <section class="sec" id="destaques" style="background:#fff7ec"><div class="eyebrow" style="color:var(--o)">Em destaque</div><h2>Pizzas para começar.</h2><p class="sub">Toque numa pizza para ver os ingredientes.</p><div class="fe" id="fe"></div></section>
 <section class="sec about" id="sobre"><div><div class="eyebrow">Sobre a Terra Viva</div><h2>Mais do que uma pizzaria, um lugar para apreciar bons momentos.</h2><p>A Terra Viva é pizzaria e cafetaria em Xai-Xai: pizzas clássicas e gourmet, cozinha italiana, sandes, entradas, cafés, milkshakes, sumos e bebidas.</p><p>Ingredientes locais, sabores globais — para comer no local ou levar.</p></div>
 <!-- Para a fachada: adicione a foto em IMG.fachada e troque o conteúdo de .fc por <img data-i="fachada"> -->
-<div class="fc"><div class="logo dk xl" style="align-items:center;margin-bottom:14px"><b>Terra Viva</b><small>Pizzaria</small></div><b>Rua Martinez Revolução</b><br>em frente de Handling, Xai-Xai</div></section>
+<div class="fc"><div class="logo dk xl" style="align-items:center;margin-bottom:14px"><b data-text="Terra Viva">Terra Viva</b><small>A sua cafeteria</small></div><b>Rua Martinez Revolução</b><br>em frente de Handling, Xai-Xai</div></section>
 <section class="sec" id="exp"><div class="eyebrow" style="color:var(--o)">Experiência gastronómica</div><h2>Do forno à mesa.</h2><div class="gal" id="gal"></div></section>
+<section class="sec" id="reel" style="background:#fff7ec"><div class="rh"><div class="eyebrow" style="color:var(--o)">Vídeo</div><h2>Veja a Terra Viva em acção.</h2><p class="sub">Um pouco do nosso dia a dia, da cozinha à mesa.</p></div><figure class="rl"><div class="vw"><video src="assets/video/terraviva-reel.mp4" poster="assets/video/poster-reel.jpg" muted loop playsinline preload="metadata" width="720" height="1280" aria-label="Vídeo: a Terra Viva em acção"></video><button class="snd" type="button" aria-label="Ligar o som" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m16 9 5 6M21 9l-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button><span class="hint">Toque para ativar o som</span></div><figcaption>Terra Viva · A sua cafeteria</figcaption></figure></section>
 <section class="sec" id="local" style="padding-top:0"><div class="loc"><div><div class="eyebrow" style="color:var(--o)">Localização</div><h2>Venha visitar-nos.</h2><p class="sub" style="opacity:1">Rua Martinez Revolução, em frente de Handling, Xai-Xai, Moçambique.<br>Código Plus: XJ5V+42 Xai-Xai</p><a class="btn d" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=XJ5V%2B42%20Xai-Xai">Abrir no Google Maps</a></div>
 <div class="mapc"><svg viewBox="0 0 24 24"><path fill="#fdb827" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.8" fill="#0c3b26"/></svg><h3 style="font-size:26px">Terra Viva Pizzaria</h3><p>Rua Martinez Revolução, em frente de Handling<br>Xai-Xai, Moçambique<br><b style="color:var(--y)">XJ5V+42 Xai-Xai</b></p><div><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=XJ5V%2B42%20Xai-Xai">Traçar rota</a></div></div></div></section>
 <section class="sec ct" id="contactos"><h2>Takeaway? Encomende agora.</h2><p>Takeaway: pequena, média e grande.</p><div class="bt"><a class="btn d" data-wa="Olá! Gostaria de fazer uma encomenda.">WhatsApp 85 354 0795</a><a class="btn d" href="tel:+258866257616">Ligar 86 625 7616</a></div></section>
-<footer><div class="logo" style="align-items:center;margin:0 auto 12px"><b>Terra Viva</b><small>Pizzaria</small></div><div>Ingredientes locais · Sabores globais<br>Rua Martinez Revolução, em frente de Handling, Xai-Xai</div></footer>
+<footer><div class="logo" style="align-items:center;margin:0 auto 12px"><b data-text="Terra Viva">Terra Viva</b><small>A sua cafeteria</small></div><div>Ingredientes locais · Sabores globais<br>Rua Martinez Revolução, em frente de Handling, Xai-Xai</div></footer>
 <a class="fw" data-wa="Olá! Gostaria de fazer uma encomenda.">WhatsApp</a>
 <div id="md"><div class="bx" id="mb"></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -186,6 +191,11 @@ const play=()=>{const p=v.play();p&&p.catch(()=>{})},sync=()=>{const u=!v.muted;
 if(rm){v.removeAttribute('autoplay');v.pause()}
 w.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted||rm){if(v.paused)play()}sync();if(h)h.remove()});
 if('IntersectionObserver'in window)new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis&&!document.hidden&&!rm)play();else v.pause()}),{threshold:.45}).observe(w);else if(!rm)play();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)v.pause();else if(vis&&!rm)play()});sync()})();
+(()=>{const w=document.querySelector('#reel .vw'),v=w&&w.querySelector('video');if(!v)return;const b=w.querySelector('.snd'),h=w.querySelector('.hint'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let vis=false;
+const play=()=>{const p=v.play();p&&p.catch(()=>{})},sync=()=>{const u=!v.muted;b.setAttribute('aria-pressed',u);b.setAttribute('aria-label',u?'Desligar o som':'Ligar o som');w.classList.toggle('un',u)};
+w.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted||rm){if(v.paused)play()}sync();if(h)h.remove()});
+if('IntersectionObserver'in window)new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis&&!document.hidden&&!rm)play();else v.pause()}),{threshold:.5}).observe(w);else if(!rm)play();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)v.pause();else if(vis&&!rm)play()});sync()})();
 document.querySelectorAll('img[data-i]').forEach(i=>i.src=IMG[i.dataset.i]);
 show(0);bind();
