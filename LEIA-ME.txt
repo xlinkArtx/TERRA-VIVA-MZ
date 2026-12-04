@@ -1,7 +1,7 @@
 TERRA VIVA - COMO PUBLICAR
 
 1. Escolha o seu endereco (dominio), por exemplo https://terravivacafeteria.com
-2. Em TODOS estes ficheiros, substitua  https://SEU-DOMINIO.com  pelo seu endereco real:
+2. Em TODOS estes ficheiros, substitua  https://xlinkartx.github.io/TERRA-VIVA-MZ  pelo seu endereco real:
    - index.html  (aparece varias vezes: canonical, og:url, og:image, twitter:image e dados JSON-LD)
    - robots.txt
    - sitemap.xml
