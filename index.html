@@ -71,6 +71,11 @@ footer{background:var(--g);color:var(--c);padding:30px 6vw 100px;text-align:cent
 .logo b,.logo.dk b{font:800 21px/1 Fraunces,Georgia,serif;letter-spacing:.04em;text-transform:uppercase;color:#17806a;text-shadow:none}
 .logo small,.logo.dk small{text-transform:uppercase;font:700 10.5px/1 Outfit,sans-serif;letter-spacing:.34em;margin:4px -.34em 0 0;color:#17806a}
 .logo.xl{padding:10px 24px 12px}.logo.xl b{font-size:40px}.logo.xl small{font-size:15px;margin-top:6px}
+
+/* Logótipo: traço central nas letras (como a placa) e sem quebra de linha */
+.logo{flex:none;white-space:nowrap}
+.logo b,.logo.dk b{white-space:nowrap;color:transparent;background:linear-gradient(to bottom,#17806a 0,#17806a 41%,#f3d65b 41%,#f3d65b 51%,#17806a 51%,#17806a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:.6px #17806a;padding-bottom:1px}
+.logo.xl b{background:linear-gradient(to bottom,#17806a 0,#17806a 42%,#f3d65b 42%,#f3d65b 50%,#17806a 50%,#17806a 100%);-webkit-background-clip:text;background-clip:text}
 </style></head><body>
 <nav><a class="logo" href="#"><b>Terra Viva</b><small>Pizzaria</small></a><div class="lk"><a href="#camadas">Camadas</a><a href="#menu">Menu</a><a href="#sobre">Sobre</a><a href="#local">Localização</a></div><a class="btn" data-wa="Olá! Gostaria de fazer uma encomenda.">Encomendar</a></nav>
 <header class="hero"><div><div class="eyebrow">Terra Viva · A sua cafetaria</div><h1>Uma experiência de sabor que <em>começa antes</em> da primeira fatia.</h1><p>Descubra pizzas irresistíveis, ingredientes selecionados e sabores preparados para tornar cada momento especial.</p><div class="bt"><a class="btn" href="#menu">Explorar o menu</a><a class="btn o" data-wa="Olá! Gostaria de fazer uma encomenda.">Fazer uma encomenda</a></div></div>
@@ -86,7 +91,7 @@ footer{background:var(--g);color:var(--c);padding:30px 6vw 100px;text-align:cent
 <section class="sec" id="exp"><div class="eyebrow" style="color:var(--o)">Experiência gastronómica</div><h2>Do forno à mesa.</h2><div class="gal" id="gal"></div></section>
 <section class="sec" id="local" style="padding-top:0"><div class="loc"><div><div class="eyebrow" style="color:var(--o)">Localização</div><h2>Venha visitar-nos.</h2><p class="sub" style="opacity:1">Rua Martinez Revolução, em frente de Handling, Xai-Xai, Moçambique.<br>Código Plus: XJ5V+42 Xai-Xai</p><a class="btn d" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=XJ5V%2B42%20Xai-Xai">Abrir no Google Maps</a></div>
 <div class="mapc"><svg viewBox="0 0 24 24"><path fill="#fdb827" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.8" fill="#0c3b26"/></svg><h3 style="font-size:26px">Terra Viva Pizzaria</h3><p>Rua Martinez Revolução, em frente de Handling<br>Xai-Xai, Moçambique<br><b style="color:var(--y)">XJ5V+42 Xai-Xai</b></p><div><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=XJ5V%2B42%20Xai-Xai">Traçar rota</a></div></div></div></section>
-<section class="sec ct" id="contactos"><h2>Takeaway? Encomende agora.</h2><p>Takeaway: pequena e média 30 Mt · grande 40 Mt</p><div class="bt"><a class="btn d" data-wa="Olá! Gostaria de fazer uma encomenda.">WhatsApp 85 354 0795</a><a class="btn d" href="tel:+258866257616">Ligar 86 625 7616</a></div></section>
+<section class="sec ct" id="contactos"><h2>Takeaway? Encomende agora.</h2><p>Takeaway: pequena, média e grande.</p><div class="bt"><a class="btn d" data-wa="Olá! Gostaria de fazer uma encomenda.">WhatsApp 85 354 0795</a><a class="btn d" href="tel:+258866257616">Ligar 86 625 7616</a></div></section>
 <footer><div class="logo" style="align-items:center;margin:0 auto 12px"><b>Terra Viva</b><small>Pizzaria</small></div><div>Ingredientes locais · Sabores globais<br>Rua Martinez Revolução, em frente de Handling, Xai-Xai</div></footer>
 <a class="fw" data-wa="Olá! Gostaria de fazer uma encomenda.">WhatsApp</a>
 <div id="md"><div class="bx" id="mb"></div></div>
