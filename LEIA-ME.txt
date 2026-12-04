@@ -1,0 +1,17 @@
+TERRA VIVA - COMO PUBLICAR
+
+1. Escolha o seu endereco (dominio), por exemplo https://terravivacafeteria.com
+2. Em TODOS estes ficheiros, substitua  https://SEU-DOMINIO.com  pelo seu endereco real:
+   - index.html  (aparece varias vezes: canonical, og:url, og:image, twitter:image e dados JSON-LD)
+   - robots.txt
+   - sitemap.xml
+   (Use "Localizar e substituir" no Bloco de Notas ou no editor.)
+3. Envie TODOS os ficheiros e a pasta assets para a hospedagem, na raiz do site.
+4. Abra o seu endereco e confirme que o logotipo e o site aparecem.
+5. Google Search Console: adicione o site, envie o sitemap.xml (SEU-ENDERECO/sitemap.xml)
+   e peca a indexacao da pagina inicial.
+6. Crie a ficha no Google Business Profile (business.google.com) com morada, telefone,
+   horario, fotos e o link do site.
+
+Opcional: quando tiver o horario de funcionamento, adicione-o aos dados JSON-LD em index.html
+(campo openingHours) e na ficha do Google.
